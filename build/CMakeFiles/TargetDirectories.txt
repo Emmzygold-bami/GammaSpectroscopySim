@@ -1,0 +1,3 @@
+/home/bamaiyi/project/MSc_GammaSpectroscopy/simulations/GammaSpectroscopySim/build/CMakeFiles/GammaSpectroscopySim.dir
+/home/bamaiyi/project/MSc_GammaSpectroscopy/simulations/GammaSpectroscopySim/build/CMakeFiles/edit_cache.dir
+/home/bamaiyi/project/MSc_GammaSpectroscopy/simulations/GammaSpectroscopySim/build/CMakeFiles/rebuild_cache.dir
